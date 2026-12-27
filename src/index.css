@@ -1,0 +1,69 @@
+@import "tailwindcss";
+
+@theme {
+  --color-navy-950: #050c1b;
+  --color-navy-900: #081329;
+  --color-navy-850: #0c1b36;
+  --color-navy-800: #112445;
+  --color-navy-700: #1a335c;
+
+  --color-gold-200: #f2e0ad;
+  --color-gold-300: #e5cb85;
+  --color-gold-400: #d4b062;
+  --color-gold-500: #b8913f;
+  --color-gold-600: #937028;
+
+  --color-ivory-50: #faf9f6;
+  --color-ivory-100: #f2efe9;
+  --color-ivory-200: #e5dfd3;
+
+  --font-display: "Cormorant Garamond", Georgia, "Times New Roman", serif;
+  --font-sans: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: var(--font-sans);
+    background-color: #050c1b;
+    color: #f2efe9;
+  }
+
+  h1,
+  h2,
+  h3,
+  .font-display {
+    font-family: var(--font-display);
+  }
+
+  .tabular-nums {
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+/* Refined gold shimmer typography strictly for the footer incubation centre credit */
+.gold-credit-link {
+  color: #e2c578;
+  transition: color 180ms cubic-bezier(0.16, 1, 0.3, 1),
+    text-shadow 180ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.gold-credit-link:hover,
+.gold-credit-link:focus-visible {
+  color: #f6e6b8;
+  text-shadow: 0 0 24px rgba(212, 176, 98, 0.35);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
