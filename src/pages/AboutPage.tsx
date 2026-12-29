@@ -52,8 +52,8 @@ export function AboutPage({ onNavigate }: AboutPageProps) {
               <div className="h-[420px] overflow-hidden rounded-sm border border-[#0B172E]/10 bg-[#081329] lg:h-full lg:min-h-[480px]">
                 <MediaFrame
                   src={ASSETS.portrait}
-                  alt="Indrajit Ghorpade executive portrait"
-                  fallbackTitle="Indrajit Ghorpade"
+                  alt="Vikram Deshmukh executive portrait"
+                  fallbackTitle="Vikram Deshmukh"
                   objectPosition="object-top"
                 />
               </div>
@@ -64,11 +64,11 @@ export function AboutPage({ onNavigate }: AboutPageProps) {
                 Executive Profile
               </p>
               <h2 className="mt-3 font-display text-3xl font-semibold text-[#071226] sm:text-4xl">
-                Indrajit Ghorpade
+                Vikram Deshmukh
               </h2>
               <div className="mt-6 space-y-5 text-[15.5px] leading-[1.78] text-[#354156]">
                 <p>
-                  Indrajit Ghorpade operates at the intersection of leadership,
+                  Vikram Deshmukh operates at the intersection of leadership,
                   modern technology, and entrepreneurial growth—helping
                   institutions, teams, and founders transform thoughtful vision
                   into tangible outcomes.

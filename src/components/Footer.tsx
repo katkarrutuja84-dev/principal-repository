@@ -21,7 +21,7 @@ export function Footer({ onNavigate }: FooterProps) {
               onClick={() => onNavigate('home')}
               className="cursor-pointer font-display text-3xl font-semibold tracking-wide text-[#F5F2EB] transition-colors hover:text-[#E5CB85]"
             >
-              Indrajit Ghorpade
+              Vikram Deshmukh
             </button>
             <p className="mt-3 max-w-sm text-sm leading-relaxed text-[#A8B2C5]">
               Leadership, technology, and entrepreneurship—committed to principled
@@ -128,7 +128,7 @@ export function Footer({ onNavigate }: FooterProps) {
 
           {/* Exact required copyright notice */}
           <p className="tabular-nums text-xs tracking-[0.04em] text-[#9EA9BE]">
-            &copy; 2026 Indrajit Ghorpade. All Rights Reserved.
+            &copy; 2026 Vikram Deshmukh. All Rights Reserved.
           </p>
         </div>
       </div>

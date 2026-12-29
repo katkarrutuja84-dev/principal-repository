@@ -24,7 +24,7 @@ export function Header({ activePage, onNavigate }: HeaderProps) {
           onClick={() => handleSelect('home')}
           className="cursor-pointer whitespace-nowrap shrink-0 font-display text-2xl font-semibold tracking-wide text-[#F5F2EB] transition-colors hover:text-[#E5CB85] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#D4B062] focus-visible:ring-offset-2 focus-visible:ring-offset-[#050C1B]"
         >
-          Indrajit Ghorpade
+          Vikram Deshmukh
         </button>
 
         {/* Zone 2: 5 concise single-line text navigation links */}

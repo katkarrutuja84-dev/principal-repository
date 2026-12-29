@@ -29,7 +29,7 @@ export function HomePage({ onNavigate }: HomePageProps) {
                 </p>
 
                 <h1 className="mt-5 text-balance font-display text-[clamp(2.85rem,5.4vw,4.5rem)] font-semibold leading-[1.06] tracking-[-0.015em] text-[#FAF9F6]">
-                  Indrajit Ghorpade
+                  Vikram Deshmukh
                 </h1>
 
                 <p className="mt-6 max-w-xl text-base leading-[1.75] text-[#C8CDD8] sm:text-[17px]">
@@ -64,8 +64,8 @@ export function HomePage({ onNavigate }: HomePageProps) {
               <div className="relative h-[440px] w-full overflow-hidden rounded-sm border border-[#D4B062]/25 bg-[#081329] lg:h-[520px]">
                 <MediaFrame
                   src={ASSETS.portrait}
-                  alt="Official studio portrait of Indrajit Ghorpade"
-                  fallbackTitle="Indrajit Ghorpade"
+                  alt="Official studio portrait of Vikram Deshmukh"
+                  fallbackTitle="Vikram Deshmukh"
                   objectPosition="object-top"
                 />
                 <div
@@ -195,7 +195,7 @@ export function HomePage({ onNavigate }: HomePageProps) {
             purpose.”
           </blockquote>
           <p className="mt-5 text-sm tracking-[0.08em] text-[#C8CDD8]">
-            Indrajit Ghorpade
+            Vikram Deshmukh
           </p>
           <div className="mt-10">
             <button

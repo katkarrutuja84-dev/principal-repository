@@ -260,12 +260,12 @@ export const JOURNEY_TIMELINE: TimelineItem[] = [
 export const GALLERY_ITEMS: GalleryItem[] = [
   {
     id: 'executive-portrait',
-    title: 'Indrajit Ghorpade — Studio Portrait',
+    title: 'Vikram Deshmukh — Studio Portrait',
     category: 'Portrait',
     year: '2026',
     caption: 'Official executive monograph portrait against a deep navy studio backdrop.',
     image: ASSETS.portrait,
-    alt: 'Studio portrait of Indrajit Ghorpade in a navy blazer',
+    alt: 'Studio portrait of Vikram Deshmukh in a navy blazer',
     aspect: 'portrait',
   },
   {
